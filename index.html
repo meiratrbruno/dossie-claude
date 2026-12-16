@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dossiê de proficiência em Claude</title>
-<meta name="claude:search" content="Dossiê de Bruno Meira para recrutadores com evidências de proficiência em Claude e automação com IA. Página de leitura com nível de maturidade, matriz de competências, casos reais anonimizados e método de trabalho. Visual de pasta de evidências, com fichas numeradas. Também serve como portfólio de IA aplicada a Customer Success.">
+<meta name="claude:search" content="Dossiê de Bruno Meira para recrutadores com evidências de proficiência em Claude e automação com IA. Página de leitura com nível de maturidade, matriz de competências, casos reais anonimizados e método de trabalho. Visual de pasta de evidências, com fichas numeradas. Também serve como portfólio de IA aplicada a operações.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -45,6 +45,37 @@ section{padding:56px 0;border-top:1px solid var(--line)}
 .stat span{font-size:13.5px;color:var(--muted);line-height:1.35}
 @media (max-width:760px){.hero-sub{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
 </style>
+
+<style>
+.live{background:var(--ink);color:var(--bg);font:500 13px/1.4 var(--mono)}
+.live .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;justify-content:space-between;padding-top:10px;padding-bottom:10px}
+.live b{font-weight:600}.live .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--mark);margin-right:8px;animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.gaps{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:34px}
+.gap{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.gap-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.gap-top .tag{color:var(--accent)}
+.st{font:600 11px/1 var(--mono);text-transform:uppercase;letter-spacing:.07em;padding:5px 7px;border-radius:3px;background:var(--accent-soft);color:var(--ink);white-space:nowrap}
+.st.go{background:var(--accent);color:#fff}.st.mk{background:var(--mark);color:var(--mark-ink)}
+:root[data-theme="dark"] .st.go{color:#0e1319}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .st.go{color:#0e1319}}
+.gap h3{font-size:19px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.steps i{height:8px;border-radius:2px;background:var(--line)}.steps i.on{background:var(--accent)}.steps i.half{background:linear-gradient(90deg,var(--accent) 50%,var(--line) 50%)}
+.steps-l{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;font:500 10.5px/1.2 var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.gap p{font-size:14.8px;color:var(--muted)}.gap p b{color:var(--ink);font-weight:600}
+.trail{position:relative;margin:0 0 0 6px;padding:0;list-style:none;border-left:2px solid var(--line)}
+.trail li{position:relative;padding:0 0 26px 26px}
+.trail li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--bg)}
+.trail li.next::before{background:var(--bg);border-color:var(--accent);border-style:dashed}
+.trail time{font:500 12px/1 var(--mono);letter-spacing:.06em;color:var(--accent);text-transform:uppercase}
+.trail h3{font-size:19px;margin:6px 0 4px}.trail p{color:var(--muted);font-size:15px;max-width:68ch}
+@media (max-width:760px){.gaps{grid-template-columns:1fr}}
+</style>
+<div class="live" role="status"><div class="wrap">
+  <span><i class="dot"></i><b>Dossiê vivo:</b> atualizado a cada 3 dias com base no meu uso real do Claude, com revisão minha antes de publicar.</span>
+  <span>Última atualização: <b>16/12/2026</b> · próxima revisão: <b>19/12/2026</b></span>
+</div></div>
 <header class="hero"><div class="wrap">
   <div class="hero-top">
     <span class="tag">Dossiê nº 01 · Dezembro de 2026</span>
@@ -52,11 +83,14 @@ section{padding:56px 0;border-top:1px solid var(--line)}
   </div>
   <h1>Proficiência em <em>Claude</em>, com provas.</h1>
   <div class="hero-sub">
-    <p>Não sou programador. Em sete meses, dirigindo o Claude, coloquei em produção um app web usado pela minha área, mais de dez skills que rodam os relatórios da semana e automações que tiraram trabalho manual da rotina de um time de Customer Success.</p>
+    <p>Não sou programador. Em sete meses, dirigindo o Claude, coloquei em produção um app web usado pela minha área, mais de dez skills que rodam os relatórios da semana e automações que tiraram trabalho manual da operação de uma área de Customer Success. Depois treinei meu time a criar as próprias skills e deixei o app funcionando sem depender de mim.</p>
     <div class="who">
       <b>Bruno Meira</b>
+      <span style="font:600 12.5px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)">Operações com IA aplicada</span>
       <span>Coordenador de Customer Success, Nuvemshop</span>
+      <span>13 anos em Supply Chain (Compras e Planejamento)</span>
       <span>MBA em Gestão da Experiência do Cliente, ESPM</span>
+      <span>Cursos oficiais do Claude, Anthropic</span>
       <a href="https://www.linkedin.com/in/brunotrmeira/">linkedin.com/in/brunotrmeira</a>
     </div>
   </div>
@@ -90,7 +124,7 @@ section{padding:56px 0;border-top:1px solid var(--line)}
 <section><div class="wrap">
   <div class="sec-head">
     <span class="tag">01 · Onde estou</span>
-    <h2>Nível 6 consolidado, nível 7 em andamento, numa escala de 9.</h2>
+    <h2>Nível 7 concluído, a caminho do 8, numa escala de 9.</h2>
     <p>Escala de maturidade no uso de IA que uso como referência. Cada degrau só conta quando existe algo rodando de verdade, não quando foi testado uma vez.</p>
   </div>
   <div class="scale">
@@ -99,13 +133,13 @@ section{padding:56px 0;border-top:1px solid var(--line)}
     <div class="lv done"><i>N3</i><b>Conectores de dados</b><small>Feito</small></div>
     <div class="lv done"><i>N4</i><b>Processos salvos como skills</b><small>Feito</small></div>
     <div class="lv done"><i>N5</i><b>Automação executável</b><small>Feito</small></div>
-    <div class="lv now"><i>N6</i><b>Rotinas agendadas, revisão só da exceção</b><small>Consolidado</small></div>
-    <div class="lv now"><i>N7</i><b>Adoção pelo time com padrão único</b><small>Em andamento</small></div>
-    <div class="lv next"><i>N8</i><b>Validação automática com casos de teste</b><small>Parcial</small></div>
+    <div class="lv done"><i>N6</i><b>Rotinas agendadas, revisão só da exceção</b><small>Feito</small></div>
+    <div class="lv now"><i>N7</i><b>Adoção pelo time com padrão único</b><small>Concluído</small></div>
+    <div class="lv next"><i>N8</i><b>Validação automática com casos de teste</b><small>Em andamento</small></div>
     <div class="lv next"><i>N9</i><b>Agentes autônomos com guardrails</b><small>Próximo</small></div>
   </div>
   <div class="scale-note">
-    <div><h3>O que sustenta o nível 6</h3><p>Envios de dados agendados para toda segunda, com segunda tentativa automática e aviso no Slack quando a fonte não atualizou. Eu só entro quando algo foge do esperado.</p></div>
+    <div><h3>O que sustenta o nível 7</h3><p>Fiz os cursos oficiais do Claude e treinei meu time a criar skills e compartilhá-las na empresa. E levei o app para um repositório aberto à organização: outras lideranças mudam e usam a ferramenta sem depender de mim.</p></div>
     <div><h3>O que falta para o 8</h3><p>Já mantenho um registro de decisões com regras de proteção. O próximo passo é uma bateria fixa de casos reais com resultado conhecido, rodada a cada mudança.</p></div>
   </div>
 </div></section>
@@ -136,7 +170,7 @@ section{padding:56px 0;border-top:1px solid var(--line)}
     <div class="comp"><div class="comp-top"><h3>Agente de navegador</h3><div class="dots" aria-label="4 de 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></div><span class="lvl">Avançado</span><p>Claude in Chrome para executar scripts, conferir páginas publicadas e operar envios em lote com intervalo controlado e registro de status linha a linha.</p></div>
     <div class="comp"><div class="comp-top"><h3>Automação com Apps Script</h3><div class="dots" aria-label="4 de 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></div><span class="lvl">Avançado</span><p>Scripts agendados que alimentam o app, disparam convites individuais de agenda com coleta de respostas e controlam estoque da minha própria operação de e-commerce.</p></div>
     <div class="comp"><div class="comp-top"><h3>Governança e qualidade</h3><div class="dots" aria-label="4 de 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></div><span class="lvl">Avançado</span><p>Rascunho por padrão, ambiente de teste separado, perfis de acesso, registro numerado de decisões e todo número rastreável até a origem.</p></div>
-    <div class="comp"><div class="comp-top"><h3>Levar o time junto</h3><div class="dots" aria-label="3 de 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div></div><span class="lvl">Intermediário, em expansão</span><p>Time e pares já usam o app e as skills. Outras lideranças ganharam autonomia para pedir mudanças direto ao Claude via GitHub, sem depender de mim.</p></div>
+    <div class="comp"><div class="comp-top"><h3>Escalar para time e lideranças</h3><div class="dots" aria-label="5 de 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div><span class="lvl">Avançado</span><p>Treinei meu time a criar e publicar skills. O app vive num repositório aberto à organização, onde outras lideranças pedem mudanças ao Claude e publicam por pull request, sem passar por mim. A solução não depende de uma pessoa.</p></div>
   </div>
 </div></section>
 
@@ -154,6 +188,7 @@ section{padding:56px 0;border-top:1px solid var(--line)}
 .case-body ul{margin:0;padding-left:18px;font-size:14.8px;display:flex;flex-direction:column;gap:6px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;padding:14px 24px;border-top:1px solid var(--line)}
 .chips span{font:500 12px/1 var(--mono);padding:6px 8px;border-radius:4px;background:var(--accent-soft);color:var(--ink)}
+.scale-row{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:baseline;padding:18px 24px;border-top:1px solid var(--line);background:var(--accent-soft)}.scale-row b{font:700 18px/1.25 var(--display)}.scale-row span{font-size:15px}@media (max-width:820px){.scale-row{grid-template-columns:1fr}}
 .minis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:6px}
 .mini{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px 20px;display:flex;flex-direction:column;gap:8px}
 .mini .tag{color:var(--accent)}.mini h3{font-size:18px}.mini p{font-size:14.8px;color:var(--muted)}
@@ -177,6 +212,7 @@ section{padding:56px 0;border-top:1px solid var(--line)}
       <div><h4>O que o Claude construiu</h4><ul><li>Front, banco de dados e login corporativo</li><li>Bot de Slack que avisa quem foi mencionado</li><li>Ingestão agendada, com nova tentativa e alerta de falha</li></ul></div>
       <div><h4>Como mantive a qualidade</h4><ul><li>Mais de 30 decisões numeradas num registro que o Claude consulta antes de mudar algo</li><li>Ambiente de teste separado da produção</li><li>Fila de bugs e feedbacks dentro do app, com prazo por tipo</li></ul></div>
     </div>
+    <div class="scale-row"><b>Feito para escalar sem mim</b><span>Levei o projeto para um repositório no GitHub aberto à organização, com passo a passo para as outras lideranças. Elas pedem o ajuste ao Claude, publicam por pull request e usam a ferramenta com autonomia. Eu não sou gargalo nem aprovador.</span></div>
     <div class="chips"><span>Vercel</span><span>GitHub</span><span>Postgres</span><span>Apps Script</span><span>Slack bot</span><span>Login Google</span></div>
   </article>
 
@@ -194,13 +230,22 @@ section{padding:56px 0;border-top:1px solid var(--line)}
     <div class="chips"><span>Skills</span><span>CRM</span><span>Google Drive</span><span>Slack</span><span>Gravações de reunião</span><span>Relatório HTML executivo</span></div>
   </article>
 
+  <article class="case">
+    <div class="case-head">
+      <div class="case-n">Evidência<b>03</b></div>
+      <div><h3>Formação oficial em Claude e treinamento do time em skills</h3>
+      <p>Concluí os cursos do Claude na página oficial da Anthropic e, em seguida, treinei meu time a transformar um processo em skill e a publicá-la para a empresa. O que era conhecimento meu virou prática de outras pessoas.</p></div>
+    </div>
+    <div class="chips"><span>Cursos oficiais do Claude</span><span>Treinamento do time</span><span>Skills compartilhadas</span></div>
+  </article>
+
   <div class="minis">
-    <div class="mini"><span class="tag">Evidência 03</span><h3>Convites de agenda em massa</h3><p>Script que cria um evento por pessoa em uma agenda secundária, por tipo de comunicado, e coleta as respostas. Corrigi junto com o Claude erro de fuso horário e um bug em que o script lia a aba errada em silêncio.</p></div>
-    <div class="mini"><span class="tag">Evidência 04</span><h3>Envio de mensagens com agente de navegador</h3><p>O Claude lê os contatos de uma planilha, envia pelo navegador com intervalo entre mensagens e registra status e horário de cada envio. Piloto feito com o time antes de ampliar.</p></div>
-    <div class="mini"><span class="tag">Evidência 05</span><h3>Skill de negociação com guardrails</h3><p>Gera a abordagem por perfil de cliente, responde objeções a partir do playbook oficial e avisa quando a conversa aciona um gatilho de escalonamento para a liderança.</p></div>
-    <div class="mini"><span class="tag">Evidência 06</span><h3>Relatório de voz do cliente</h3><p>Skill que junta pesquisa de satisfação e entrevistas de retenção num relatório executivo em HTML, sempre no mesmo modelo, só trocando a fonte de dados a cada ciclo.</p></div>
-    <div class="mini"><span class="tag">Evidência 07</span><h3>Minha própria loja virtual</h3><p>Na Capsia, minha marca de moda, usei o Claude para auditar pixel e campanhas, ligar analytics a um painel, ajustar a vitrine com JavaScript e depurar o controle de reposição de estoque.</p></div>
-    <div class="mini"><span class="tag">Evidência 08</span><h3>Revisão de segurança de script</h3><p>Antes de rodar um script recebido de terceiros, pedi análise ao Claude. Ele apontou código ofuscado com cara de malicioso e o arquivo foi descartado.</p></div>
+    <div class="mini"><span class="tag">Evidência 04</span><h3>Convites de agenda em massa</h3><p>Script que cria um evento por pessoa em uma agenda secundária, por tipo de comunicado, e coleta as respostas. Corrigi junto com o Claude erro de fuso horário e um bug em que o script lia a aba errada em silêncio.</p></div>
+    <div class="mini"><span class="tag">Evidência 05</span><h3>Envio de mensagens com agente de navegador</h3><p>O Claude lê os contatos de uma planilha, envia pelo navegador com intervalo entre mensagens e registra status e horário de cada envio. Piloto feito com o time antes de ampliar.</p></div>
+    <div class="mini"><span class="tag">Evidência 06</span><h3>Skill de negociação com guardrails</h3><p>Gera a abordagem por perfil de cliente, responde objeções a partir do playbook oficial e avisa quando a conversa aciona um gatilho de escalonamento para a liderança.</p></div>
+    <div class="mini"><span class="tag">Evidência 07</span><h3>Relatório de voz do cliente</h3><p>Skill que junta pesquisa de satisfação e entrevistas de retenção num relatório executivo em HTML, sempre no mesmo modelo, só trocando a fonte de dados a cada ciclo.</p></div>
+    <div class="mini"><span class="tag">Evidência 08</span><h3>Minha própria loja virtual</h3><p>Na Capsia, minha marca de moda, usei o Claude para auditar pixel e campanhas, ligar analytics a um painel, ajustar a vitrine com JavaScript e depurar o controle de reposição de estoque.</p></div>
+    <div class="mini"><span class="tag">Evidência 09</span><h3>Revisão de segurança de script</h3><p>Antes de rodar um script recebido de terceiros, pedi análise ao Claude. Ele apontou código ofuscado com cara de malicioso e o arquivo foi descartado.</p></div>
   </div>
 </div></section>
 
@@ -289,10 +334,45 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
 footer p+p{margin-top:6px}
 @media (max-width:820px){.close{grid-template-columns:1fr}}
 </style>
+<section><div class="wrap">
+  <div class="sec-head">
+    <span class="tag">Trilha · o que estou fechando</span>
+    <h2>Os gaps que já mapeei e onde cada um está hoje.</h2>
+    <p>Cada avanço nasce do meu uso do Claude no período. Eu reviso antes de entrar aqui.</p>
+  </div>
+  <div class="gaps">
+    <div class="gap"><div class="gap-top"><span class="tag">N8 · Validação automática</span><span class="st go">Em andamento</span></div>
+      <h3>Bateria fixa de casos de teste</h3>
+      <div class="steps"><i class="on"></i><i class="half"></i><i></i></div>
+      <div class="steps-l"><span>Registro de decisões</span><span>Casos com resposta conhecida</span><span>Roda a cada mudança</span></div>
+      <p><b>Fecha o gap quando:</b> toda mudança numa skill for conferida contra casos reais antes de entrar.</p></div>
+    <div class="gap"><div class="gap-top"><span class="tag">N9 · Agentes autônomos</span><span class="st">Próximo</span></div>
+      <h3>Agentes com guardrails</h3>
+      <div class="steps"><i class="half"></i><i></i><i></i></div>
+      <div class="steps-l"><span>Gatilhos de escalonamento</span><span>Agente decide e executa</span><span>Auditoria do que fez</span></div>
+      <p><b>Fecha o gap quando:</b> um fluxo rodar sozinho dentro de limites claros e registrar cada decisão.</p></div>
+    <div class="gap"><div class="gap-top"><span class="tag">Evidência 03 · Formação</span><span class="st mk">A documentar</span></div>
+      <h3>Certificados verificáveis</h3>
+      <div class="steps"><i class="on"></i><i></i><i></i></div>
+      <div class="steps-l"><span>Cursos concluídos</span><span>Certificado em mãos</span><span>Link na evidência</span></div>
+      <p><b>Fecha o gap quando:</b> o nome de cada curso e o link do certificado estiverem na Evidência 03.</p></div>
+    <div class="gap"><div class="gap-top"><span class="tag">Evidência 03 · Treinamento</span><span class="st mk">A medir</span></div>
+      <h3>Alcance do treinamento do time</h3>
+      <div class="steps"><i class="on"></i><i></i><i></i></div>
+      <div class="steps-l"><span>Time treinado</span><span>Pessoas e skills contadas</span><span>Número publicado</span></div>
+      <p><b>Fecha o gap quando:</b> houver número real de pessoas treinadas e skills publicadas a partir do treinamento.</p></div>
+  </div>
+  <ol class="trail">
+    <li class="next"><time>Próxima revisão · 19/12/2026</time><h3>Novas evidências em análise</h3><p>Aguardando o ciclo de 3 dias: o que eu fizer com o Claude até lá entra como candidato a evidência.</p></li>
+    <li><time>16/12/2026</time><h3>Nível 7 concluído no dossiê</h3><p>Cursos oficiais do Claude, treinamento do time em skills e app em repositório aberto à organização, para as lideranças mudarem e usarem sem depender de mim.</p></li>
+    <li><time>16/12/2026</time><h3>Dossiê publicado no GitHub Pages</h3><p>Publicação na minha conta pessoal, feita com o Claude in Chrome sem terminal, e início do ciclo de atualização a cada 3 dias.</p></li>
+  </ol>
+</div></section>
+
 <section><div class="wrap close">
   <div>
     <p class="quote">"Eu quero ser <mark>substituído pela IA</mark>."</p>
-    <p>É o tema do que eu publico no LinkedIn. Cada tarefa repetitiva que eu passo para o Claude libera tempo para o que só eu faço: desenvolver gente, falar com cliente e decidir.</p>
+    <p>É o tema do que eu publico no LinkedIn. Cada tarefa repetitiva que eu passo para o Claude libera tempo para o que só eu faço: desenhar processo, desenvolver gente, falar com cliente e decidir.</p>
   </div>
   <div class="cta">
     <b>Quer ver funcionando?</b>
