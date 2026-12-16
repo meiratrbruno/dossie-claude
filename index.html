@@ -43,6 +43,14 @@ section{padding:56px 0;border-top:1px solid var(--line)}
 .stat:first-child{border-left:0}
 .stat b{font:800 40px/1 var(--display);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
 .stat span{font-size:13.5px;color:var(--muted);line-height:1.35}
+.res{margin-top:22px}
+.res .tag{display:block;margin-bottom:12px;color:var(--accent)}
+.res-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.res-item{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.res-item b{font:800 36px/1.05 var(--display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.res-item b.txt{font-size:24px;line-height:1.15}
+.res-item span{font-size:14.5px;color:var(--muted);line-height:1.4}
+@media (max-width:860px){.res-grid{grid-template-columns:1fr 1fr}}@media (max-width:460px){.res-grid{grid-template-columns:1fr}}
 @media (max-width:760px){.hero-sub{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
 </style>
 
@@ -100,6 +108,15 @@ section{padding:56px 0;border-top:1px solid var(--line)}
     <div class="stat"><b>10+</b><span>skills próprias em uso recorrente pelo time</span></div>
     <div class="stat"><b>1</b><span>app web em produção, com banco de dados, login e bot de Slack</span></div>
     <div class="stat"><b>9</b><span>sistemas integrados em fluxos reais</span></div>
+  </div>
+  <div class="res">
+    <span class="tag">Resultado para a área</span>
+    <div class="res-grid">
+      <div class="res-item"><b>23</b><span>pessoas usam o app e as skills no dia a dia</span></div>
+      <div class="res-item"><b>1 dia antes</b><span>rotinas semanais da área antecipadas em um dia, e esse tempo virou ação</span></div>
+      <div class="res-item"><b>1h ou mais</b><span>por semana devolvida a cada pessoa, lideranças e time</span></div>
+      <div class="res-item"><b class="txt">Decisões mais rápidas</b><span>Ainda é recente: o ganho medido até aqui é velocidade de decisão, não variação de indicador</span></div>
+    </div>
   </div>
 </div></header>
 
